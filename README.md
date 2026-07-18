@@ -13,7 +13,6 @@ Currently based in Bangalore, India.
 *   **Game Development**: Unity, C# Scripting, Blender
 *   **Web and Backend**: Node.js, Express, React, EJS
 *   **ML and Data**: Jupyter Notebook, NumPy, Pandas, Scikit Learn
-*   **Tools and Platforms**: Git, GitHub, VS Code, Linux, Docker
 
 
 ### Featured Projects
