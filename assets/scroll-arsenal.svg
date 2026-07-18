@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="520" viewBox="0 0 850 520">
+  <defs>
+    <style>
+      .arsenal-title {
+        font-family: Georgia, 'Times New Roman', serif;
+        font-size: 26px;
+        font-weight: bold;
+        fill: #1a1a2e;
+        letter-spacing: 3px;
+      }
+      .arsenal-kanji {
+        font-family: Georgia, serif;
+        font-size: 14px;
+        fill: #c0392b;
+        letter-spacing: 4px;
+      }
+      .arsenal-sub {
+        font-family: Georgia, serif;
+        font-size: 14px;
+        fill: #5a4a3a;
+        font-style: italic;
+      }
+      .category-label {
+        font-family: 'Courier New', monospace;
+        font-size: 11px;
+        fill: #8b7355;
+        letter-spacing: 3px;
+      }
+      .tech-badge {
+        rx: 6;
+        ry: 6;
+      }
+      .tech-text {
+        font-family: 'Courier New', monospace;
+        font-size: 12px;
+        fill: #e8d5b7;
+        font-weight: bold;
+      }
+    </style>
+    <linearGradient id="parchment3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8d5b7" />
+      <stop offset="50%" stop-color="#f0e4ce" />
+      <stop offset="100%" stop-color="#e8d5b7" />
+    </linearGradient>
+    <filter id="paper3">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="4" result="noise" />
+      <feColorMatrix type="saturate" values="0" in="noise" result="grey-noise" />
+      <feBlend in="SourceGraphic" in2="grey-noise" mode="multiply" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="url(#parchment3)" filter="url(#paper3)" />
+
+  <!-- Background decorative kanji -->
+  <text x="50" y="350" font-size="280" opacity="0.03" fill="#1a1a2e" font-family="serif">武</text>
+
+  <!-- Section Title -->
+  <text x="425" y="40" text-anchor="middle" class="arsenal-kanji">武器庫</text>
+  <text x="425" y="72" text-anchor="middle" class="arsenal-title">Arsenal</text>
+  <text x="425" y="95" text-anchor="middle" class="arsenal-sub">The tools I wield.</text>
+
+  <!-- Decorative line -->
+  <line x1="330" y1="108" x2="520" y2="108" stroke="#c0392b" stroke-width="1" opacity="0.4" />
+
+  <!-- ═══ LANGUAGES ═══ -->
+  <text x="425" y="145" text-anchor="middle" class="category-label">LANGUAGES</text>
+
+  <!-- Python -->
+  <rect x="100" y="158" width="90" height="30" fill="#1a1a2e" class="tech-badge" />
+  <text x="145" y="178" text-anchor="middle" class="tech-text">Python</text>
+
+  <!-- JavaScript -->
+  <rect x="200" y="158" width="110" height="30" fill="#1a1a2e" class="tech-badge" />
+  <text x="255" y="178" text-anchor="middle" class="tech-text">JavaScript</text>
+
+  <!-- TypeScript -->
+  <rect x="320" y="158" width="110" height="30" fill="#1a1a2e" class="tech-badge" />
+  <text x="375" y="178" text-anchor="middle" class="tech-text">TypeScript</text>
+
+  <!-- C# -->
+  <rect x="440" y="158" width="55" height="30" fill="#1a1a2e" class="tech-badge" />
+  <text x="467" y="178" text-anchor="middle" class="tech-text">C#</text>
+
+  <!-- Rust -->
+  <rect x="505" y="158" width="70" height="30" fill="#1a1a2e" class="tech-badge" />
+  <text x="540" y="178" text-anchor="middle" class="tech-text">Rust</text>
+
+  <!-- C -->
+  <rect x="585" y="158" width="40" height="30" fill="#1a1a2e" class="tech-badge" />
+  <text x="605" y="178" text-anchor="middle" class="tech-text">C</text>
+
+  <!-- HTML -->
+  <rect x="635" y="158" width="75" height="30" fill="#1a1a2e" class="tech-badge" />
+  <text x="672" y="178" text-anchor="middle" class="tech-text">HTML5</text>
+
+  <!-- ═══ GAME DEV ═══ -->
+  <text x="425" y="230" text-anchor="middle" class="category-label">GAME DEV</text>
+
+  <rect x="285" y="243" width="80" height="30" fill="#1a1a2e" class="tech-badge" />
+  <text x="325" y="263" text-anchor="middle" class="tech-text">Unity</text>
+
+  <rect x="375" y="243" width="100" height="30" fill="#1a1a2e" class="tech-badge" />
+  <text x="425" y="263" text-anchor="middle" class="tech-text">Blender</text>
+
+  <rect x="485" y="243" width="80" height="30" fill="#1a1a2e" class="tech-badge" />
+  <text x="525" y="263" text-anchor="middle" class="tech-text">C#</text>
+
+  <!-- ═══ WEB & BACKEND ═══ -->
+  <text x="425" y="315" text-anchor="middle" class="category-label">WEB &amp; BACKEND</text>
+
+  <rect x="145" y="328" width="70" height="30" fill="#1a1a2e" class="tech-badge" />
+  <text x="180" y="348" text-anchor="middle" class="tech-text">CSS3</text>
+
+  <rect x="225" y="328" width="95" height="30" fill="#1a1a2e" class="tech-badge" />
+  <text x="272" y="348" text-anchor="middle" class="tech-text">Node.js</text>
+
+  <rect x="330" y="328" width="100" height="30" fill="#1a1a2e" class="tech-badge" />
+  <text x="380" y="348" text-anchor="middle" class="tech-text">Express</text>
+
+  <rect x="440" y="328" width="75" height="30" fill="#1a1a2e" class="tech-badge" />
+  <text x="477" y="348" text-anchor="middle" class="tech-text">React</text>
+
+  <rect x="525" y="328" width="60" height="30" fill="#1a1a2e" class="tech-badge" />
+  <text x="555" y="348" text-anchor="middle" class="tech-text">EJS</text>
+
+  <rect x="595" y="328" width="110" height="30" fill="#1a1a2e" class="tech-badge" />
+  <text x="650" y="348" text-anchor="middle" class="tech-text">JavaScript</text>
+
+  <!-- ═══ ML & DATA ═══ -->
+  <text x="425" y="400" text-anchor="middle" class="category-label">ML &amp; DATA</text>
+
+  <rect x="225" y="413" width="95" height="30" fill="#1a1a2e" class="tech-badge" />
+  <text x="272" y="433" text-anchor="middle" class="tech-text">Jupyter</text>
+
+  <rect x="330" y="413" width="85" height="30" fill="#1a1a2e" class="tech-badge" />
+  <text x="372" y="433" text-anchor="middle" class="tech-text">NumPy</text>
+
+  <rect x="425" y="413" width="95" height="30" fill="#1a1a2e" class="tech-badge" />
+  <text x="472" y="433" text-anchor="middle" class="tech-text">Pandas</text>
+
+  <rect x="530" y="413" width="100" height="30" fill="#1a1a2e" class="tech-badge" />
+  <text x="580" y="433" text-anchor="middle" class="tech-text">Sklearn</text>
+
+  <!-- ═══ TOOLS ═══ -->
+  <text x="425" y="480" text-anchor="middle" class="category-label">TOOLS</text>
+
+  <rect x="195" y="490" width="60" height="28" fill="#1a1a2e" class="tech-badge" />
+  <text x="225" y="509" text-anchor="middle" class="tech-text">Git</text>
+
+  <rect x="265" y="490" width="85" height="28" fill="#1a1a2e" class="tech-badge" />
+  <text x="307" y="509" text-anchor="middle" class="tech-text">GitHub</text>
+
+  <rect x="360" y="490" width="95" height="28" fill="#1a1a2e" class="tech-badge" />
+  <text x="407" y="509" text-anchor="middle" class="tech-text">VS Code</text>
+
+  <rect x="465" y="490" width="75" height="28" fill="#1a1a2e" class="tech-badge" />
+  <text x="502" y="509" text-anchor="middle" class="tech-text">Linux</text>
+
+  <rect x="550" y="490" width="100" height="28" fill="#1a1a2e" class="tech-badge" />
+  <text x="600" y="509" text-anchor="middle" class="tech-text">Docker</text>
+
+  <!-- Decorative red accent dots -->
+  <circle cx="80" cy="50" r="3" fill="#c0392b" opacity="0.15" />
+  <circle cx="770" cy="480" r="4" fill="#c0392b" opacity="0.1" />
+  <circle cx="85" cy="490" r="2" fill="#c0392b" opacity="0.12" />
+</svg>
